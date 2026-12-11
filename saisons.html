@@ -1,0 +1,143 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Saisons - A Knight of the Seven Kingdoms</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-lg">
+            <div class="container">
+
+                <a class="navbar-brand" href="index.html">
+                    A Knight of the Seven Kingdoms
+                </a>
+
+                <button class="navbar-toggler" type="button"
+                    data-bs-toggle="collapse" data-bs-target="#menu"
+                    aria-controls="menu" aria-expanded="false"
+                    aria-label="Ouvrir le menu">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="menu">
+                    <ul class="navbar-nav ms-auto align-items-lg-center">
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="index.html">Accueil</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link" href="personnages.html">Personnages</a>
+                        </li>
+
+                        <li class="nav-item">
+                            <a class="nav-link active" href="saisons.html">Saisons</a>
+                        </li>
+
+                        <li class="nav-item ms-lg-3">
+                            <button id="themeToggle" class="theme-button" type="button">
+                                ☀ Mode clair
+                            </button>
+                        </li>
+
+                    </ul>
+                </div>
+
+            </div>
+        </nav>
+    </header>
+
+    <main class="container py-5">
+
+        <h1 class="text-center mb-3">Les saisons</h1>
+
+        <p class="text-center mb-5">
+            Retrouvez les informations sur les saisons de la série.
+        </p>
+
+        <h2 class="section-title">Dates de diffusion</h2>
+
+        <div class="timeline">
+
+            <div class="timeline-item">
+                <h3>Saison 1</h3>
+                <p>Du 18 janvier au 22 février 2026</p>
+                <span class="badge badge-gold">Diffusée</span>
+            </div>
+
+            <div class="timeline-item">
+                <h3>Saison 2</h3>
+                <p>Prévue pour 2027</p>
+                <span class="badge badge-coming">À venir</span>
+            </div>
+
+        </div>
+
+        <h2 class="section-title mt-5">Tableau des saisons</h2>
+
+        <div class="table-responsive">
+
+            <table class="table table-bordered table-hover season-table">
+
+                <thead>
+                    <tr>
+                        <th>Saison</th>
+                        <th>Nombre d'épisodes</th>
+                        <th>Dates de diffusion</th>
+                        <th>Chaîne / plateforme</th>
+                        <th>Score critique</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>Saison 1</td>
+                        <td>6</td>
+                        <td>18/01/2026 au 22/02/2026</td>
+                        <td>HBO / HBO Max</td>
+                        <td>94 % Rotten Tomatoes</td>
+                    </tr>
+
+                    <tr>
+                        <td>Saison 2</td>
+                        <td>6 prévus</td>
+                        <td>Prévue pour 2027</td>
+                        <td>HBO / HBO Max</td>
+                        <td>Non disponible</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        <p class="small mt-3">
+            Le score critique correspond aux notes sur Rotten Tomatoes.
+            La saison 2 n'a pas encore été diffusée, aucun score n'est disponible.
+        </p>
+
+    </main>
+
+    <footer>
+        <div class="container text-center">
+            <p>A Knight of the Seven Kingdoms</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="js/script.js"></script>
+
+</body>
+</html>

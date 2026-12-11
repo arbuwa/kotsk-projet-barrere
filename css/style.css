@@ -1,0 +1,320 @@
+
+/* COULEURS DU SITE */
+
+:root {
+    --fond: #1b1916;
+    --fond-secondaire: #29231d;
+    --texte: #e5dccb;
+    --texte-secondaire: #c9c0b1;
+    --or: #c5a46d;
+    --bordure: #80643e;
+    --carte: #27221d;
+}
+
+/* MODE CLAIR */
+
+body.light-mode {
+    --fond: #eee5d3;
+    --fond-secondaire: #d9cbb2;
+    --texte: #30271d;
+    --texte-secondaire: #62513d;
+    --or: #80603a;
+    --bordure: #a58a61;
+    --carte: #e4d8c2;
+}
+
+/* STYLE GENERAL */
+
+body {
+    background-color: var(--fond);
+    color: var(--texte);
+    font-family: Arial, sans-serif;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+h1, h2, h3, h4 {
+    font-family: Georgia, serif;
+    color: var(--or);
+}
+
+h1 {
+    font-size: 36px;
+    margin-bottom: 20px;
+}
+
+p {
+    line-height: 1.7;
+}
+
+/* NAVIGATION */
+
+.navbar {
+    background-color: var(--fond-secondaire);
+    border-bottom: 2px solid var(--bordure);
+    padding: 18px 0;
+}
+
+.navbar-brand {
+    color: var(--or) !important;
+    font-family: Georgia, serif;
+    font-size: 21px;
+}
+
+.navbar .nav-link {
+    color: var(--texte) !important;
+    margin-left: 12px;
+    transition: color 0.3s;
+}
+
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+    color: var(--or) !important;
+}
+
+.navbar-toggler {
+    border-color: var(--bordure);
+}
+
+.navbar-toggler-icon {
+    filter: invert(0.7);
+}
+
+/* BOUTON MODE CLAIR / SOMBRE */
+
+.theme-button {
+    background-color: var(--fond);
+    color: var(--or);
+    border: 1px solid var(--bordure);
+    border-radius: 5px;
+    padding: 8px 13px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.theme-button:hover {
+    background-color: var(--or);
+    color: var(--fond);
+}
+
+/* CONTENU */
+
+main {
+    min-height: 65vh;
+}
+
+.section-title {
+    font-size: 27px;
+    border-bottom: 1px solid var(--bordure);
+    padding-bottom: 10px;
+    margin-bottom: 25px;
+}
+
+.text-gold {
+    color: var(--or);
+}
+
+/* AFFICHE */
+
+.poster-image {
+    width: 100%;
+    max-width: 370px;
+    max-height: 500px;
+    object-fit: cover;
+    border: 2px solid var(--bordure);
+    border-radius: 5px;
+}
+
+/* BOUTON */
+
+.btn-gold {
+    background-color: var(--or);
+    color: #171513;
+    border: 1px solid var(--bordure);
+    padding: 10px 22px;
+}
+
+.btn-gold:hover {
+    background-color: var(--bordure);
+    color: white;
+}
+
+/* INFORMATIONS TECHNIQUES */
+
+.info-table {
+    color: var(--texte);
+    border-color: var(--bordure);
+}
+
+.info-table th {
+    background-color: var(--fond-secondaire);
+    color: var(--or);
+    width: 30%;
+}
+
+.info-table td {
+    background-color: var(--carte);
+    color: var(--texte);
+}
+
+/* CAROUSEL */
+
+.carousel {
+    border: 1px solid var(--bordure);
+    border-radius: 5px;
+    overflow: hidden;
+}
+
+.carousel-image {
+    height: 420px;
+    object-fit: cover;
+    object-position: center;
+}
+
+/* CARTES PERSONNAGES */
+
+.character-card {
+    background-color: var(--carte);
+    color: var(--texte);
+    border: 1px solid var(--bordure);
+    border-radius: 5px;
+    overflow: hidden;
+    transition: transform 0.3s;
+}
+
+.character-card:hover {
+    transform: translateY(-4px);
+}
+
+.character-image {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+    object-position: center;
+}
+
+.character-card .card-title {
+    color: var(--or);
+    font-size: 23px;
+}
+
+.character-card .card-text {
+    color: var(--texte);
+}
+
+/* BADGES */
+
+.badge-gold {
+    background-color: #9c7945;
+    color: white;
+}
+
+.badge-danger {
+    background-color: #873e35;
+    color: white;
+}
+
+.badge-coming {
+    background-color: #536b49;
+    color: white;
+}
+
+/* CHRONOLOGIE */
+
+.timeline {
+    border-left: 2px solid var(--bordure);
+    margin-left: 10px;
+    padding-left: 25px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 30px;
+}
+
+.timeline-item::before {
+    content: "";
+    position: absolute;
+    left: -33px;
+    top: 5px;
+    width: 14px;
+    height: 14px;
+    background-color: var(--or);
+    border-radius: 50%;
+}
+
+.timeline-item h3 {
+    font-size: 23px;
+}
+
+/* TABLEAU DES SAISONS */
+
+.season-table {
+    color: var(--texte);
+    border-color: var(--bordure);
+}
+
+.season-table th {
+    background-color: var(--fond-secondaire);
+    color: var(--or);
+    vertical-align: middle;
+}
+
+.season-table td {
+    background-color: var(--carte);
+    color: var(--texte);
+    vertical-align: middle;
+}
+
+.season-table tbody tr:hover td {
+    background-color: var(--fond-secondaire);
+}
+
+/* FOOTER */
+
+footer {
+    background-color: var(--fond-secondaire);
+    border-top: 1px solid var(--bordure);
+    color: var(--texte-secondaire);
+    padding: 22px 0;
+}
+
+footer p {
+    margin: 0;
+    font-family: Georgia, serif;
+}
+
+/* TELEPHONE */
+
+@media screen and (max-width: 768px) {
+
+    h1 {
+        font-size: 29px;
+    }
+
+    .navbar-brand {
+        font-size: 17px;
+    }
+
+    .navbar .nav-link {
+        margin-left: 0;
+        padding: 10px 0;
+    }
+
+    .theme-button {
+        margin-top: 10px;
+    }
+
+    .carousel-image {
+        height: 280px;
+    }
+
+    .character-image {
+        height: 350px;
+    }
+
+    .info-table th {
+        width: 40%;
+    }
+
+}
